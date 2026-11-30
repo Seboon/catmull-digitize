@@ -1,0 +1,72 @@
+# This file contains metadata for your plugin.
+
+# This file should be included when you package your plugin.
+
+# Mandatory items:
+
+[general]
+name=Catmull-Digitize
+qgisMinimumVersion=3.30
+qgisMaximumVersion=4.99
+# QGIS 4 / Qt6 compatible (flag used by the QGIS 3.x Qt6 builds, kept for them)
+supportsQt6=True
+description=Easily draw shapes mixing curved and straight lines with a single tool
+version=1.1
+author=Sébastien Poudroux (Kheper 3D)
+email=sebastien.poudroux@kheper3d.com
+
+about=Catmull-Digitize draws lines and polygons mixing smooth curves and straight lines with a single tool, without switching digitizing tools. Curves are computed with a centripetal Catmull-Rom spline that goes exactly through every clicked point; hold Ctrl to place a cusp node (sharp corner).
+    Features:
+    - curved and straight segments in the same shape, live preview while drawing
+    - smooth closing of polygons (requires snapping and self-snapping)
+    - snapping and tracing support, avoid intersections respected
+    - add ring, fill ring, reshape and split features with the same curves
+    - points at a regular spacing along a curve (point layers)
+    - regular vertex density (maximum distance between vertices), adjustable tension
+    - customizable keyboard shortcuts, line style and colours
+    - French and English interface and user guide (included, opens from the About tab)
+    Compatible with QGIS 3.30+ and QGIS 4. No external dependency.
+
+tracker=https://github.com/Seboon/catmull-digitize/issues
+repository=https://github.com/Seboon/catmull-digitize
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+changelog=
+    1.1 - Compatible with QGIS 4 (Qt6), still compatible with QGIS 3.30+
+        - Curve engine rewritten (reliable undo, live update of tension and nodes)
+        - Geometries created in the layer CRS and type (single/multi, Z/M)
+        - Avoid intersections options respected, reshape and split fixed
+        - Tool shortcuts (Esc, Backspace, V) no longer steal the keys of the other QGIS tools
+        - Single modifier shortcuts (Ctrl, Shift, Alt) saved, clean unload/reload
+        - New method: points along the curve (point layers)
+        - Regular vertex density: maximum distance between vertices
+        - Reshape / split / rings only available when the layer has geometries
+        - Settings dialog fits its content, tooltips on tension and nodes, point spacing only on point layers
+        - Settings dialog and actions translated (French, otherwise English)
+        - Direct access shortcuts to the tabs work even when the tool is not active
+    1.0 - Initial release
+# Tags are comma separated with spaces allowed
+tags=digitizing, editing, curve, spline, catmull-rom, polygon, line, archaeology, drawing
+
+homepage=https://github.com/Seboon/catmull-digitize
+category=Vector
+icon=icons/plugin_icon.svg
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+# Category of the plugin: Raster, Vector, Database or Web
+
+# If the plugin can run on QGIS Server.
+server=False
+

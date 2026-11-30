@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="24"
+   viewBox="0 0 24 24"
+   width="24"
+   version="1.1"
+   id="svg26"
+   sodipodi:docname="cuspnode_icon.svg"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs30" />
+  <sodipodi:namedview
+     id="namedview28"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:object-paths="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:snap-center="true"
+     inkscape:snap-text-baseline="true"
+     inkscape:snap-bbox="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-global="false"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:zoom="5.737877"
+     inkscape:cx="-14.20386"
+     inkscape:cy="21.000799"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="3832"
+     inkscape:window-y="712"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g23708" />
+  <g
+     id="g21872"
+     transform="matrix(3.7795276,0,0,3.7795276,-42.229816,-1.5422566)">
+    <g
+       id="g22662">
+      <g
+         id="g23708">
+        <path
+           d="m 12.039524,1.5793262 c 0,0 2.285965,1.4931354 1.708263,4.0494454 l 3.08613,-4.4787739"
+           id="path858"
+           style="fill:none;stroke:#8cbe8c;stroke-width:0.529167;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 13.42398,4.8323199 h 1.439664 V 6.2719841 H 13.42398 Z"
+           id="path20990"
+           style="fill:#bebebe;stroke:#8c8c8c;stroke-width:0.479887" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="24"
+   viewBox="0 0 24 24"
+   width="24"
+   version="1.1"
+   id="svg26"
+   sodipodi:docname="smoothNode_icon.svg"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs30" />
+  <sodipodi:namedview
+     id="namedview28"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:object-paths="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:snap-center="true"
+     inkscape:snap-text-baseline="true"
+     inkscape:snap-bbox="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-global="true"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:zoom="5.7378771"
+     inkscape:cx="-6.0126767"
+     inkscape:cy="10.021128"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="3832"
+     inkscape:window-y="712"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1460" />
+  <g
+     id="g21872"
+     transform="matrix(3.7795276,0,0,3.7795276,-42.229816,-1.5422566)">
+    <g
+       id="g22662">
+      <g
+         id="g23708">
+        <g
+           id="g1460"
+           transform="translate(-5.8629169,1.2715778)">
+          <g
+             id="g3193"
+             transform="translate(0,0.22794929)">
+            <path
+               style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#8cbe8c;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:markers stroke fill;stop-color:#000000;stop-opacity:1"
+               id="path847"
+               d="m 20.839991,0.31480318 a 2.2133622,2.2133622 0 0 1 1.572797,2.35017392 2.2133622,2.2133622 0 0 1 -2.02104,1.9779798 2.2133622,2.2133622 0 0 1 -2.315762,-1.6230381 2.2133622,2.2133622 0 0 1 1.16973,-2.57463362"
+               sodipodi:type="arc"
+               sodipodi:arc-type="arc"
+               sodipodi:start="5.0004444"
+               sodipodi:end="4.2610094"
+               sodipodi:ry="2.2133622"
+               sodipodi:rx="2.2133622"
+               sodipodi:cy="2.4369707"
+               sodipodi:cx="20.211201"
+               sodipodi:open="true" />
+            <g
+               id="g3102"
+               transform="matrix(0.74698344,0,0,0.74698344,3.1821915,1.2397657)">
+              <g
+                 id="g3106"
+                 transform="translate(-0.10903615,0.29322015)">
+                <ellipse
+                   style="font-variation-settings:normal;fill:none;fill-opacity:1;stroke:#8c8c8c;stroke-width:1.27513;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill;stop-color:#000000"
+                   id="ellipse1057"
+                   cx="22.573338"
+                   cy="-1.3568053"
+                   rx="0.95977604"
+                   ry="0.95977581" />
+                <ellipse
+                   style="font-variation-settings:normal;fill:#bebebe;fill-opacity:1;stroke:none;stroke-width:1.64013;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill;stop-color:#000000"
+                   id="ellipse3323"
+                   cx="22.573338"
+                   cy="-1.3568053"
+                   rx="0.95977604"
+                   ry="0.95977581" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

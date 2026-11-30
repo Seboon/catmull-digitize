@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="24"
+   viewBox="0 0 24 24"
+   width="24"
+   version="1.1"
+   id="svg26"
+   sodipodi:docname="tension_icon.svg"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs30" />
+  <sodipodi:namedview
+     id="namedview28"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:object-paths="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:snap-center="true"
+     inkscape:snap-text-baseline="true"
+     inkscape:snap-bbox="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-global="true"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:zoom="4.0572918"
+     inkscape:cx="-15.404364"
+     inkscape:cy="36.600769"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="3832"
+     inkscape:window-y="712"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g15136" />
+  <g
+     id="g21872"
+     transform="matrix(3.7795276,0,0,3.7795276,-42.229816,-1.5422566)">
+    <g
+       id="g22662">
+      <g
+         id="g23708">
+        <g
+           id="g1460"
+           transform="translate(-5.8629169,1.2715778)">
+          <g
+             id="g21981"
+             transform="translate(-0.00407527,0.02037881)" />
+          <g
+             id="g15136">
+            <g
+               id="g15394">
+              <path
+                 style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#8cbe8c;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:markers stroke fill;stop-color:#000000;stop-opacity:1"
+                 d="m 22.554771,-0.05652633 c 0,0 -2.341884,-0.45250342 -3.346218,0.0328459 -0.591639,0.28591269 -1.01161,0.91633769 -1.239985,1.53247753 -0.362759,0.9787006 -0.09274,3.1299268 -0.09274,3.1299268"
+                 id="path20890"
+                 sodipodi:nodetypes="caac"
+                 transform="translate(-0.00407531,0.02037882)" />
+              <g
+                 id="g11440"
+                 transform="translate(10.509395,0.11260223)">
+                <path
+                   style="fill:none;stroke:#4d4d4d;stroke-width:0.529167;stroke-miterlimit:4;stroke-dasharray:1.5875, 0.529167;stroke-dashoffset:0;paint-order:markers stroke fill;stop-color:#000000"
+                   d="M 7.3623537,4.5465004 12.041301,-0.14874974"
+                   id="path13186"
+                   sodipodi:nodetypes="cc" />
+              </g>
+              <path
+                 d="m 22.002045,-0.58479851 h 1.097302 v 1.097302 h -1.097302 z"
+                 id="path21868"
+                 style="fill:#bebebe;stroke:#8c8c8c;stroke-width:0.365767" />
+              <path
+                 d="M 17.323098,4.1104517 H 18.4204 v 1.097302 h -1.097302 z"
+                 id="path20990"
+                 style="fill:#bebebe;stroke:#8c8c8c;stroke-width:0.365767" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
