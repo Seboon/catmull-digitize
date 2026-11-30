@@ -31,8 +31,9 @@ def qgis_language():
     locale = ""
     try:
         locale = QgsApplication.locale() or ""
-    except Exception:
-        pass
+    except (AttributeError, RuntimeError):
+        # QGIS application not initialised (scripts, tests): fall back on the settings below
+        locale = ""
     if len(locale) < 2 or locale.upper() == "C":
         # QGIS sets its locale at startup; read the settings if it was not done (scripts, tests)
         settings = QgsSettings()
