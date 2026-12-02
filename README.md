@@ -40,6 +40,16 @@ python make_release.py                 # -> dist/catmull_digitize_<version>.zip
 `python make_release.py --doc-only` builds the documentation only (`help/build/html`).
 The documentation is published on GitHub Pages by `.github/workflows/docs.yml`.
 
+## Publishing a version
+
+1. Update `version` and `changelog` in `metadata.txt` (and `help/source/*/changelog.rst`).
+2. Publish a GitHub release whose tag is that version (e.g. `1.2`).
+3. `.github/workflows/release.yml` builds the zip, checks it with Bandit and detect-secrets
+   (the blocking checks of plugins.qgis.org), attaches it to the release and uploads it to
+   plugins.qgis.org, using the `QGIS_PLUGIN_TOKEN` repository secret (a token created in
+   the *Tokens* tab of the plugin page on plugins.qgis.org). Without the secret, upload the
+   zip attached to the release by hand.
+
 ## License
 
 Copyright (C) 2026 Sébastien Poudroux / Kheper 3D.
